@@ -1,12 +1,12 @@
 # Helpline AI Layer — Validation Report
 
-_Generated 2026-05-19T08:41:50 by `tooling/validate/validate_all.py`._
+_Generated 2026-05-20T07:48:49 by `tooling/validate/validate_all.py`._
 
 **13/13 checks passed.**
 
 | Check | Result | Detail |
 |-------|--------|--------|
-| App — test suite | ✅ PASS | pytest: 9 passed in 0.19s |
+| App — test suite | ✅ PASS | pytest: 9 passed in 0.18s |
 | App — type check | ✅ PASS | pyright: 0 errors, 0 warnings, 0 informations |
 | App — runtime smoke | ✅ PASS | app smoke: seeded 1 user, 2 tickets |
 | CLAUDE.md hierarchy | ✅ PASS | 8 CLAUDE.md files present |
